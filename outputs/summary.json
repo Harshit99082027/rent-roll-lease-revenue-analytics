@@ -1,0 +1,16 @@
+{
+  "leases_total": 180,
+  "leases_active": 164,
+  "annualised_rent_cr": 760.14,
+  "walt_years": 3.41,
+  "expiring_12m_leases": 22,
+  "expiring_12m_rent_pct": 13.29,
+  "expiring_24m_rent_pct": 27.18,
+  "top10_tenant_concentration_pct": 14.08,
+  "largest_sector": "Professional services",
+  "largest_sector_pct": 19.36,
+  "below_market_leases": 78,
+  "below_market_uplift_cr": 52.42,
+  "arrears_over_30d_leases": 18,
+  "arrears_rent_at_risk_cr": 81.56
+}
